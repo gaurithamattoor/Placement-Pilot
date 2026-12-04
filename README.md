@@ -1,6 +1,6 @@
 # PlacementPilot – Placement Readiness Coaching Agent
 
-**PlacementPilot** is an AI-powered placement readiness coaching agent designed to help students prepare for campus placements through personalised resume analysis, job description matching, skill gap identification and structured preparation plans.
+**PlacementPilot** is an AI-powered placement readiness coaching agent designed to help students prepare for campus placements through personalised resume analysis, job description matching, skill gap identification and structured preparation plans.  
 
 ## Features
 
@@ -9,7 +9,7 @@
 - **Skill Gap Analysis:** Compares a student's resume against target job descriptions to identify missing skills and areas that need improvement.
 - **Personalised Preparation Plan:** Generates a structured four-week placement preparation roadmap based on identified skill gaps.
 - **Mentor Support:** Allows mentors to review and approve personalised preparation plans.
-- **Progress Tracking:** Helps students monitor their preparation progress through the application.
+- **Progress Tracking:** Helps students monitor their preparation progress through the application....
 - **Application Memory:** Uses SQLite to store application-related data and support progress tracking.
 
 ## How It Works
